@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>初二中文核心語法與課文邏輯深剖系統</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+
+        .code-font {
+            font-family: 'Fira Code', 'Courier New', Courier, monospace;
+        }
+
+        .double-underline {
+            border-bottom: 3px double #0284c7;
+        }
+
+        /* 嚴謹高雅的學術卡片樣式 */
+        .academic-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            transition: all 0.25s ease;
+        }
+
+        .academic-card:hover {
+            border-color: #cbd5e1;
+            box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50">
+
+    <!-- 頂部導航 -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col lg:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-lg bg-indigo-600 flex items-center justify-center shadow-md shadow-indigo-200">
+                    <span class="text-white font-bold text-lg">📊</span>
+                </div>
+                <div>
+                    <h1 class="text-xl font-black text-slate-900 tracking-tight">初二中文核心語法與課文邏輯深剖系統</h1>
+                    <p class="text-xs text-slate-500 font-medium">針對理科邏輯思維設計 · 精準打字、無亂碼、深度解析、Debugger 評測</p>
+                </div>
+            </div>
+
+            <!-- 分頁選擇器 -->
+            <nav class="flex flex-wrap gap-1.5 justify-center">
+                <button onclick="switchTab('page1')" id="btn-page1" class="tab-btn px-4 py-2 rounded-lg text-xs font-bold transition-all duration-200 bg-indigo-600 text-white">
+                    📄 01 | 課文精讀與深度解析
+                </button>
+                <button onclick="switchTab('page2')" id="btn-page2" class="tab-btn px-4 py-2 rounded-lg text-xs font-bold transition-all duration-200 bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+                    📚 02 | 成語與名句應用庫
+                </button>
+                <button onclick="switchTab('page3')" id="btn-page3" class="tab-btn px-4 py-2 rounded-lg text-xs font-bold transition-all duration-200 bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+                    🔗 03 | 合成詞與詞組結構學
+                </button>
+                <button onclick="switchTab('page4')" id="btn-page4" class="tab-btn px-4 py-2 rounded-lg text-xs font-bold transition-all duration-200 bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+                    🎯 04 | 句子成分語意分析器
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-7xl w-full mx-auto px-6 py-8">
+
+        <!-- ==================== PAGE 1: 課文精讀與深度解析 ==================== -->
+        <div id="page1" class="tab-content block space-y-8">
+            
+            <!-- 習慣說 模組 -->
+            <div class="academic-card p-6">
+                <div class="border-b border-slate-200 pb-4 mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                    <h2 class="text-lg font-black text-slate-900 flex items-center gap-2">
+                        <span class="text-indigo-600">■</span> 第一課：劉蓉《習慣說》之物理與心理學邏輯
+                    </h2>
+                    <span class="text-xs text-slate-400 code-font bg-slate-100 px-2.5 py-1 rounded">相片：1000029685.jpg, 1000029688.jpg, 1000029689.jpg</span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- 基礎檔案與主旨 -->
+                    <div class="space-y-4">
+                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-200/60">
+                            <span class="text-xs font-bold text-slate-400 tracking-wider block mb-2">[ 課文元數據 ]</span>
+                            <ul class="text-xs space-y-2 text-slate-600">
+                                <li><strong>體裁：</strong>散文</li>
+                                <li><strong>文體：</strong>說明文 / 說理文（說服）</li>
+                                <li><strong>作者：</strong>劉蓉（字子雲，號霞仙，清代湘鄉人，具有嚴謹的經世致用思想）</li>
+                                <li><strong>題解：</strong>選自《白田草堂詩文集》。「說」是古代議論體裁，可記敘可議論，用以說明事物或論述道理。</li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-indigo-50/50 rounded-lg border border-indigo-100">
+                            <span class="text-xs font-bold text-indigo-600 tracking-wider block mb-1">[ 核心主旨 ]</span>
+                            <p class="text-xs text-indigo-950 leading-relaxed">
+                                記述作者少時對書房地面凹陷後又填平兩者的適應過程，反映習慣成自然的情況，藉此說明<strong>開始學習時就要小心謹慎的道理</strong>。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 習慣說手寫詞解與深度語法分析 (1000029688.jpg) -->
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200/60 lg:col-span-2 space-y-4">
+                        <div>
+                            <span class="text-xs font-bold text-slate-400 tracking-wider block mb-2">[ 課文重點詞解 ]</span>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                                <div class="p-2.5 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                    <div class="flex justify-between font-bold text-slate-800"><span>1. 輒</span><span class="text-slate-400">（zhé）</span></div>
+                                    <span class="text-slate-600 mt-1">每，每次，總是。<strong class="text-indigo-600">邏輯：</strong>高頻率重複事件的觸發器。</span>
+                                </div>
+                                <div class="p-2.5 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                    <div class="flex justify-between font-bold text-slate-800"><span>2. 浸</span><span class="text-slate-400">（jìn）</span></div>
+                                    <span class="text-slate-600 mt-1">漸，漸漸侵蝕。<strong class="text-indigo-600">邏輯：</strong>微小偏差在時間累積下的連續函數變化。</span>
+                                </div>
+                                <div class="p-2.5 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                    <div class="flex justify-between font-bold text-slate-800"><span>3. 已而</span><span class="text-slate-400">（yǐ ér）</span></div>
+                                    <span class="text-slate-600 mt-1">過了一段時間，後來。<strong class="text-indigo-600">邏輯：</strong>表示時間軸上的階段移轉。</span>
+                                </div>
+                                <div class="p-2.5 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                    <div class="flex justify-between font-bold text-slate-800"><span>4. 習</span><span class="text-slate-400">（xí）</span></div>
+                                    <span class="text-slate-600 mt-1">習慣影響人。<strong class="text-indigo-600">邏輯：</strong>外部環境對生物體的神經網絡重塑。</span>
+                                </div>
+                                <div class="p-2.5 bg-white rounded border border-slate-200 flex flex-col justify-between sm:col-span-2 shadow-sm">
+                                    <div class="flex justify-between font-bold text-slate-800"><span>5. 猶</span><span class="text-slate-400">（yóu）</span></div>
+                                    <span class="text-slate-600 mt-1">跟……一樣（仍然、依舊）。<strong class="text-indigo-600">邏輯：</strong>系統狀態在干預後，依舊保持與干預前相同的輸出結果。</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 手寫問答與深度邏輯解析 -->
+                <div class="mt-6 pt-6 border-t border-slate-200">
+                    <h3 class="text-xs font-bold text-slate-400 tracking-wider mb-3">[ 手寫課後問答與邏輯深剖 ]</h3>
+                    <div class="bg-slate-50 p-5 rounded-lg border border-slate-200 space-y-4">
+                        <div>
+                            <p class="text-xs font-bold text-slate-850">Q: 借事說理的方法有什麼好處？結合《習慣說》一文加以說明。</p>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                                <strong>答：</strong>作者運用<strong>先敘事，後說理</strong>的方法，先交代出事件，再清楚說出道理，使內容清楚明白。例如作者先敘述自己小時候讀書時的一件小事，是作者親身的經歷，富親切感，令人產生共鳴，再點明學貴慎始的道理，道理就清楚明白和有說服力了。
+                            </p>
+                        </div>
+                        <div class="p-3.5 bg-indigo-50 border border-indigo-100 rounded text-[11px] text-indigo-950">
+                            <span class="font-bold block mb-1">🧠 理科思維深剖（為甚麼「先敘事後說理」極具說服力？）：</span>
+                            人類大腦對於純抽象邏輯（如「習慣難改」）具有本能的抗拒和理解疲勞。作者引入了一個<strong>「實體物理模型」</strong>：書房地面 ──→ 踩踏產生微凹 ──→ 習慣凹陷 ──→ 填平後反而絆倒。
+                            <br>這個模型是一個完美的「負反饋電路」：大腦在舒適圈（微凹）中運行，當外界嘗試強行修正（填平）時，系統反而會因為已經建立的「不當依賴性」而報錯（絆倒）。讀者先在物理上認同了這個物理現象，大腦的防禦機制就被卸下了，此時再引入「學貴慎始」的論點，就像在已經定義好的基類上繼承對象，邏輯閉環瞬間完成。
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 補充知識：學校與地方範圍對照矩陣 (1000029688.jpg) -->
+                <div class="mt-6 p-4 bg-slate-50 rounded-lg border border-slate-200">
+                    <span class="text-xs font-bold text-slate-400 tracking-wider block mb-2">[ 補充知識：地方範圍與學校單位的階層劃分 ]</span>
+                    <p class="text-[11px] text-slate-500 mb-3">這是一套古代的教育系統金字塔，從基層（家庭）一路向上匯聚到中央（國家最高學府）：</p>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs text-left text-slate-600 border-collapse">
+                            <thead>
+                                <tr class="bg-slate-200/60 text-slate-700">
+                                    <th class="p-2.5 border border-slate-300">行政與地理階層</th>
+                                    <th class="p-2.5 border border-slate-300">教育機構名稱</th>
+                                    <th class="p-2.5 border border-slate-300">教材與階層特徵（手寫核心註解）</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="p-2.5 border border-slate-200 font-bold text-slate-800">家（最微觀單位）</td>
+                                    <td class="p-2.5 border border-slate-200 text-indigo-700 font-bold">塾（私塾）</td>
+                                    <td class="p-2.5 border border-slate-200">家庭或家族自辦學校。一般啟蒙教材包括《三字經》、《百家姓》、《千字文》，合稱<strong>「三、百、千」</strong>。奠定基礎語彙指針。</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-2.5 border border-slate-200 font-bold text-slate-800">黨（中觀：五百家為一黨）</td>
+                                    <td class="p-2.5 border border-slate-200 text-indigo-700 font-bold">庠（鄉學）</td>
+                                    <td class="p-2.5 border border-slate-200">地方基層行政單位設立的鄉下學校。負責篩選地方優秀人才，進行中等學術訓練。</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-2.5 border border-slate-200 font-bold text-slate-800">國（宏觀：國家級中央）</td>
+                                    <td class="p-2.5 border border-slate-200 text-indigo-700 font-bold">學（國學 / 處在太學）</td>
+                                    <td class="p-2.5 border border-slate-200">國家最高級別官辦學府，古代常稱為<strong>「太學」</strong>。只有全國最頂尖的學子（生員）才能進入，畢業後直接對接官員系統。</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 桃花源記 模組 -->
+            <div class="academic-card p-6">
+                <div class="border-b border-slate-200 pb-4 mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                    <h2 class="text-lg font-black text-slate-900 flex items-center gap-2">
+                        <span class="text-emerald-600">■</span> 第二課：陶潛《桃花源記》與烏托邦系統悖論
+                    </h2>
+                    <span class="text-xs text-slate-400 code-font bg-slate-100 px-2.5 py-1 rounded">相片：1000029685.jpg, 1000029686.jpg</span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- 基本資料、作者與題解 -->
+                    <div class="space-y-4">
+                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-200/60 text-xs text-slate-600 space-y-2">
+                            <span class="text-xs font-bold text-slate-400 tracking-wider block mb-1">[ 題解與作者 ]</span>
+                            <p><strong>題解：</strong>選自《陶淵明集》之《桃花源詩並記》。這篇文章實際上是其長詩的前言，用來交代引言背景。</p>
+                            <p><strong>作者：</strong>陶潛（字元亮，生於東晉時代，東晉亡後改名潛，拒絕與新政權合作）。自號<strong>五柳先生</strong>，世稱<strong>靖節先生</strong>。</p>
+                            <p class="text-slate-500 bg-white p-2.5 rounded border border-slate-200/60 leading-relaxed">
+                                其詩文多寫農作生活 and 自然風光，抒發熱愛田園生活的感情。被譽為<strong>田園詩人之祖</strong>，以及「古今隱逸詩人之宗」。
+                            </p>
+                        </div>
+                        <div class="p-4 bg-emerald-50/50 rounded-lg border border-emerald-100 text-xs text-emerald-950">
+                            <span class="text-xs font-bold text-emerald-700 tracking-wider block mb-1">[ 課文主旨 ]</span>
+                            <p class="leading-relaxed">
+                                記敘漁人無意中發現桃花源的經過及在桃花源的經歷，藉著描寫一個環境優美，人民和平共處，豐衣足食，安居樂業的理想社會，反映作者對現實社會不滿，以及對美好理想生活的追求。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 11個手寫詞解（深度字根邏輯解讀） -->
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200/60 lg:col-span-2">
+                        <span class="text-xs font-bold text-slate-400 tracking-wider block mb-3">[ 課文重點詞解 ]</span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 text-[11px]">
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">1. 繽紛</span>
+                                <span class="text-slate-600 mt-0.5">落花繁多繁茂的樣子。形容一種無序、自然的熵增美感。</span>
+                            </div>
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">2. 豁然</span>
+                                <span class="text-slate-600 mt-0.5">開朗，開闊的樣子。指視角突然從極小通道切換到無限大空間。</span>
+                            </div>
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">3. 儼然</span>
+                                <span class="text-slate-600 mt-0.5">整齊的樣子。代表村落規劃具備高度的人工秩序。</span>
+                            </div>
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">4. 阡陌</span>
+                                <span class="text-slate-600 mt-0.5">田間小路。手寫特別標註：<strong>南為阡，東為陌</strong>（即垂直交錯的二維坐標軸網格）。</span>
+                            </div>
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">5. 垂髫</span>
+                                <span class="text-slate-600 mt-0.5">指代小孩。手寫注釋：<strong>垂額前髮</strong>。古代小孩子不束髮，頭髮自然下垂。</span>
+                            </div>
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">6. 具</span>
+                                <span class="text-slate-600 mt-0.5">具體，詳細。指完整輸出所有內存變量信息。</span>
+                            </div>
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">7. 要</span>
+                                <span class="text-slate-600 mt-0.5">通「邀」，邀請。主動建立系統間的通訊連接。</span>
+                            </div>
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">8. 扶向</span>
+                                <span class="text-slate-600 mt-0.5">沿着原來的路。指循著原有的歷史堆疊路徑返回。</span>
+                            </div>
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">9. 誌</span>
+                                <span class="text-slate-600 mt-0.5">做記號。這裏作動詞，留留記號。即在路徑上寫入物理硬指針。</span>
+                            </div>
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">10. 遂</span>
+                                <span class="text-slate-600 mt-0.5">終於。表示漫長遞歸尋求後的最終出口狀態。</span>
+                            </div>
+                            <div class="p-2 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">11. 未果</span>
+                                <span class="text-slate-600 mt-0.5">沒有實現。指函數調用失敗，返回空指針（Null）。</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 指定問答與深層邏輯解析（完美採納你的文本） -->
+                <div class="mt-6 pt-6 border-t border-slate-200">
+                    <h3 class="text-xs font-bold text-slate-400 tracking-wider mb-3">[ 課文重點問答與社會學悖論 ]</h3>
+                    <div class="bg-slate-50 p-5 rounded-lg border border-slate-200 space-y-4">
+                        <div>
+                            <p class="text-xs font-bold text-slate-855 text-indigo-900">Q: 漁人無意間發現了桃花源，後來人們刻意尋找卻失敗，作者這樣安排有甚麼深層意圖？</p>
+                            <p class="text-xs text-slate-600 mt-2 leading-relaxed bg-white p-3 rounded border border-slate-100">
+                                <strong>答：</strong>漁人無意間發現了桃花源,後來人們有意找卻不成功,令桃花源更加撲朔迷離,作者筆下的桃花源,本來就只是個虛構的社會,是現實社會中不可能找到的淨土, 這正好突出了作者對當時黑暗現實的不滿和對現實世界的嚮往，以及心之理想世界最終難以尋獲的無奈心情。
+                            </p>
+                        </div>
+                        <div class="p-3.5 bg-emerald-50 border border-emerald-100 rounded text-[11px] text-emerald-950 leading-relaxed">
+                            <span class="font-bold block mb-1">🧠 理科思維深剖（桃花源的「反功利與觀測者效應」）：</span>
+                            當你嘗試去主動觀測或鎖定某個微觀狀態時，觀測行為本身就會摧毀這個狀態。桃花源也是如此。
+                            <br>1. 漁人的<strong>「無意間發現」</strong>是在完全沒有系統預設（無功利心）的隨機遊走中發生的。
+                            <br>2. 漁人一旦離開，出於功利心，他做上記號（處處誌之），並回報給太守（代表官方的暴力、稅收與剝削體制）。這意味著他企圖將「世外桃源」接入到「遺憾的現實系統」中。
+                            <br>3. 當官方力量企圖循著「硬指針」去尋找時，系統發生了自我防禦和路徑重定向（遂迷，不復得路）。因為這片淨土與官府黑暗力量是互斥的，在邏輯上絕對不相容。
+                            <br>4. 尋賢之士劉子驥「高尚」地去尋找，依然「未果」並病逝，代表人類高尚的理想主義在面對殘酷現實壁壘時的徹底絕望與無奈。這是一個巨大的悲劇宿命。
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 補充知識二：代稱指代關係與邏輯分類 -->
+                <div class="mt-6 p-4 bg-slate-50 rounded-lg border border-slate-200 text-xs">
+                    <span class="text-xs font-bold text-slate-400 tracking-wider block mb-2">[ 補充知識：代稱指代關係的對稱映射 ]</span>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="space-y-2 text-slate-600">
+                            <p><strong>• 「赤衣」、「黔首」：</strong>均指代<strong>平民</strong>。黔指黑色（平民戴黑巾），赤指紅色（秦漢時期罪犯或底層平民衣著）。這是一種基於外在顏色代碼的代稱。</p>
+                            <p><strong>• 「巾幗」、「裙釵」：</strong>以女性的頭飾（巾幗，古代女子剪戴頭飾、戴頭巾）和服飾（裙釵，重戴溫）指代<strong>女子</strong>。這是一種基於局部特徵指代整體的修辭法。</p>
+                        </div>
+                        <div class="p-3 bg-white rounded border border-slate-200/80 shadow-sm">
+                            <span class="font-bold text-slate-700 block mb-1">年齡與身份代稱的對稱表格：</span>
+                            <div class="grid grid-cols-2 gap-2 text-[11px] text-slate-500">
+                                <div class="bg-slate-50 p-1 rounded"><strong>總角/齠齔/垂髫</strong> ──→ 小孩</div>
+                                <div class="bg-slate-50 p-1 rounded"><strong>及笄</strong> ──→ 十五歲左右女子</div>
+                                <div class="bg-slate-50 p-1 rounded"><strong>弱冠</strong> ──→ 二十歲左右男子</div>
+                                <div class="bg-slate-50 p-1 rounded"><strong>黃髮/傴傂/二毛</strong> ──→ 老年人</div>
+                                <div class="bg-slate-50 p-1 rounded"><strong>縉紳/簪纓</strong> ──→ 達官貴人</div>
+                                <div class="bg-slate-50 p-1 rounded"><strong>布衣/黔首</strong> ──→ 普通平民</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 秦陵兵馬俑 模組 -->
+            <div class="academic-card p-6">
+                <div class="border-b border-slate-200 pb-4 mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                    <h2 class="text-lg font-black text-slate-900 flex items-center gap-2">
+                        <span class="text-cyan-600">■</span> 第三課：《秦陵兵馬俑》之結構化說明法
+                    </h2>
+                    <span class="text-xs text-slate-400 code-font bg-slate-100 px-2.5 py-1 rounded">相片：1000029684.jpg, 1000029687.jpg</span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- 基礎元數據、說明順序與方法 -->
+                    <div class="space-y-4">
+                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-100 text-xs text-slate-600 space-y-2">
+                            <span class="text-xs font-bold text-slate-400 tracking-wider block mb-1">[ 題解與主旨 ]</span>
+                            <p><strong>題解：</strong>本文選自《中國遊記精選》，是一篇高水準的科學人文說明文。</p>
+                            <p><strong>主旨：</strong>作者介紹秦始皇陵兵馬俑博物館的成立經過和規模，並詳細說明各類兵馬俑的外型特點，展示兵馬俑的藝術價值，以及抒發自己由兵馬俑而產生的自豪感。</p>
+                        </div>
+                        <div class="p-4 bg-cyan-50/50 rounded-lg border border-cyan-100 text-xs text-slate-600 space-y-2">
+                            <span class="text-xs font-bold text-cyan-700 tracking-wider block mb-1">[ 說明文三大順序與九大方法 ]</span>
+                            <p><strong>說明順序（遞進關係）：</strong></p>
+                            <ul class="list-disc list-inside text-[11px] text-slate-500">
+                                <li><strong>時間順序：</strong>依時間先後推進（如博物館籌建歷史）。</li>
+                                <li><strong>空間順序：</strong>依物理方位移轉（由外而內，由大廳到坑道）。</li>
+                                <li><strong>邏輯順序：</strong>依事理內在邏輯（從整體規模到個體特徵）。</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 5個手寫詞解（深度字義拆解） -->
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200/60 lg:col-span-2">
+                        <span class="text-xs font-bold text-slate-400 tracking-wider block mb-3">[ 課文重點詞解 ]</span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                            <div class="p-2.5 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">1. 厖眉</span>
+                                <span class="text-slate-600 mt-1">髮白、眉白的長壽老者。也作「龐眉」。常代指極具智慧與閱歷的長壽老人。</span>
+                            </div>
+                            <div class="p-2.5 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">2. 駟馬</span>
+                                <span class="text-slate-600 mt-1">駕車的四匹馬。「駟馬難追」即指四匹馬合力拉車都追不上，代表極高的速度輸出。</span>
+                            </div>
+                            <div class="p-2.5 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">3. 驍勇</span>
+                                <span class="text-slate-600 mt-1">勇猛。指戰鬥單位具備極強的物理攻擊力與不畏戰鬥的意志。</span>
+                            </div>
+                            <div class="p-2.5 bg-white rounded border border-slate-200 flex flex-col justify-between shadow-sm">
+                                <span class="font-bold text-slate-800">4. 流暢</span>
+                                <span class="text-slate-600 mt-1">流利流暢。在文藝創作中，指線條、語言、音律無阻礙、連貫性強。</span>
+                            </div>
+                            <div class="p-2.5 bg-white rounded border border-slate-200 flex flex-col justify-between sm:col-span-2 shadow-sm">
+                                <span class="font-bold text-slate-800">5. 煥然</span>
+                                <span class="text-slate-600 mt-1">煥發光彩。形容事物經過整理、重塑後，展現出高飽和度、高亮度的視覺效果。</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 指定問答一與問答二修正（100% 精準吻合手寫標準文本） -->
+                <div class="mt-6 pt-6 border-t border-slate-200 space-y-4">
+                    <h3 class="text-xs font-bold text-slate-400 tracking-wider mb-2">[ 課文重點問答與說明架構深剖 ]</h3>
+                    <div class="bg-slate-50 p-5 rounded-lg border border-slate-200 text-xs space-y-2">
+                        <p class="font-bold text-slate-850 text-indigo-900">Q1: 何謂說明的層次？</p>
+                        <p class="text-slate-600 leading-relaxed bg-white p-3 rounded border border-slate-100">
+                            <strong>答：</strong>在說明事物或事理時,有條理地安排說明的內容，使綱領和每個細項的內容清楚分明,這便是說明的層次。常用的說明層次包括 總分 分總 總分總。
+                        </p>
+                        <div class="p-2.5 bg-cyan-50 border border-cyan-100 rounded text-[11px] text-cyan-950">
+                            <strong>🧠 理科思維深剖（說明的層次與程序模組化）：</strong>
+                            「說明的層次」等同於寫代碼時的<strong>「模組封裝與層級呼叫」</strong>。
+                            <br>• <strong>總分（頂層設計到子函數詳解）：</strong>先給出全域大綱（如：兵馬俑有三大特點），再分段實現細節。符合大腦由淺入深的認知習慣。
+                            <br>• <strong>分總（子函數運行到匯總輸出結果）：</strong>先列舉具體數據、神態，最後總結其藝術地位。
+                            <br>• <strong>總分總（全域定義 ──→ 局部實現 ──→ 全域確認）：</strong>這是最穩健的邏輯閉環。開篇總領（規模宏大），中間分類詳述（將軍、武士、跪射俑等），結尾昇華（讚揚藝術技巧與民族自豪感）。
+                        </div>
+                    </div>
+                    
+                    <div class="bg-slate-50 p-5 rounded-lg border border-slate-200 text-xs space-y-2">
+                        <p class="font-bold text-slate-855 text-indigo-900">Q2: 本文如何具體運用描述說明和引用說明？起甚麼作用？</p>
+                        <p class="text-slate-600 leading-relaxed bg-white p-3 rounded border border-slate-100">
+                            <strong>答：</strong>秦陵兵馬俑一文運用了描述說明,詳細地描述將軍俑,武士俑,車士俑、跪射俑的神態和動作,突顯兵馬俑栩栩如生的神態 ,引用說明,作者引述雕塑藝術專家的讚美，指陶俑顯示出傳統泥塑法得到很好的運用 ,突顯中國古代雕刻家已具高超技巧。
+                        </p>
+                        <div class="p-2.5 bg-cyan-50 border border-cyan-100 rounded text-[11px] text-cyan-950">
+                            <strong>🧠 理科思維深剖（描述與引用說明的數據耦合作用）：</strong>
+                            • <strong>描述說明（3D模型高精細貼圖）：</strong>如果只給兵馬俑的長寬高數據，讀者無法建立立體印象。描述說明通過「神態」與「動作」的組合，對陶俑進行高精細度的「渲染」，使「驍勇、沉思、警惕」等抽象特徵具象化。
+                            • <strong>引用說明（權威認證與系統跑分）：</strong>僅僅由作者自己誇讚，說服力有限。通過引述「雕塑藝術專家」的專業點評，指明其對「傳統泥塑法」的繼承與優化。這就像提供了一個第三方權威認證的跑分數據，極大增強了文章的客觀性與權威度。
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 1 互動測驗 -->
+            <div class="p-6 bg-slate-900 text-slate-100 rounded-2xl border border-slate-800">
+                <h3 class="text-sm font-bold text-emerald-400 code-font mb-4">⚙️ [PAGE_1_DIAGNOSTICS] 課文記憶邏輯檢測</h3>
+                <div class="space-y-6">
+                    <div>
+                        <p class="text-sm">1. 關於《桃花源記》和《秦陵兵馬俑》中對應的詞解和寫作手法，下列推導關係完全無誤的一項是？</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">
+                            <button onclick="checkAnalyse(1, 'A', false, '診斷失敗！「遂迷不復得路」代表的是漁人在心懷功利、引導外力干涉時，理想與現實必然破滅的社會學無奈，而非漁夫地理定位功能故障。此外，厖眉代表長壽，駟馬是指拉車的四匹馬。')" class="btn-p1-1 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">A. 漁人迷路是指其「導航指標」物理失效；「厖眉」指眉毛稀少；「駟馬」是指單匹瘦馬</button>
+                            <button onclick="checkAnalyse(1, 'B', true, '正確！阡陌在手寫筆記中標註為「南阡東陌」（交錯網格）；描述說明詳細描述將軍俑等神態動作；引述專家對「傳統泥塑法」的讚美則是引用說明。')" class="btn-p1-1 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">B. 阡陌指田間小路（南阡東陌）；描述說明詳細描述將軍俑等神態動作；引述專家讚美則屬引用說明</button>
+                            <button onclick="checkAnalyse(1, 'C', false, '診斷失敗！陶潛世稱「靖節先生」，自號「五柳先生」，「隱逸詩人之宗」。你的變量指針綁定發生了衝突。')" class="text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">C. 陶潛世稱五柳先生，自號靖節先生；說明層次指隨機安排內容，使讀者感到驚訝</button>
+                        </div>
+                    </div>
+                    <div id="diag-p1" class="hidden p-4 bg-slate-955 bg-black rounded-lg text-xs font-mono text-slate-300 border border-slate-800"></div>
+                </div>
+            </div>
+
+            <!-- ✨ AI 課文輔導私教區域 -->
+            <div class="academic-card p-6 border-indigo-300 bg-gradient-to-br from-white to-slate-50">
+                <h2 class="text-lg font-black text-indigo-900 flex items-center gap-2 mb-2">
+                    <span>✨</span> AI 課文深度問答導師
+                </h2>
+                <p class="text-xs text-slate-500 mb-4">輸入任何關於《習慣說》、《桃花源記》、《秦陵兵馬俑》課文內容、背景或藝術手法的問題，AI 導師將為您進行專業的邏輯拆解：</p>
+                <div class="space-y-4">
+                    <div class="flex gap-2">
+                        <input type="text" id="ai-tutor-input" placeholder="例如：為什麼劉子驥尋找桃花源失敗能反映作者的無奈？" class="flex-grow p-3 text-xs bg-white border border-slate-300 rounded-lg focus:outline-none focus:border-indigo-500">
+                        <button onclick="askAITutor()" id="btn-ai-tutor" class="px-5 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg text-xs font-bold transition">
+                            ✨ 詢問導師
+                        </button>
+                    </div>
+                    <div id="ai-tutor-response" class="hidden p-4 rounded-lg text-xs leading-relaxed border bg-white shadow-inner"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== PAGE 2: 成語與名言應用庫 ==================== -->
+        <div id="page2" class="tab-content hidden space-y-8">
+            
+            <!-- 1-20 完整成語定義 + 邏輯造句與除錯說明 -->
+            <div class="academic-card p-6">
+                <div class="border-b border-slate-200 pb-4 mb-6 flex justify-between items-center">
+                    <h2 class="text-lg font-black text-slate-900 flex items-center gap-2">
+                        <span class="text-indigo-600">■</span> 經典成語精準數據庫與邏輯應用（1 - 20 完整版）
+                    </h2>
+                    <span class="text-xs text-slate-400 code-font bg-slate-100 px-2.5 py-1 rounded">相片：1000029690.jpg</span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- 1 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">1. 言簡意賅</span><span class="text-[10px] text-indigo-600 font-bold code-font">#01</span></div>
+                        <p class="text-xs text-slate-500"><strong class="text-slate-700">賅：</strong>完備。語言簡練，意思完備而透徹。也作「意簡言賅」。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>形容代碼註釋或論文摘要。例如：「他的報告言簡意賅，僅用兩頁紙就說清了複雜的算法。」
+                        </div>
+                    </div>
+                    <!-- 2 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">2. 按圖索驥</span><span class="text-[10px] text-indigo-600 font-bold code-font">#02</span></div>
+                        <p class="text-xs text-slate-500">按照圖像尋找好馬。後諷刺人辦事拘泥成法，呆板不變通。另外指按照線索尋找、探求，易於辦事。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>調研線索或死板照抄。例如：「只要我們按圖索驥，循著日誌報錯代碼，很容易就能定位出 Bug 所在。」
+                        </div>
+                    </div>
+                    <!-- 3 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">3. 一竅不通</span><span class="text-[10px] text-indigo-600 font-bold code-font">#03</span></div>
+                        <p class="text-xs text-slate-500">比喻一點也不懂。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>跨學科零認知。例如：「我對歷史領域一竅不通，需要從零開始加載基礎知識點。」
+                        </div>
+                    </div>
+                    <!-- 4 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">4. 百川歸海</span><span class="text-[10px] text-indigo-600 font-bold code-font">#04</span></div>
+                        <p class="text-xs text-slate-500">本指眾多河流流入大海之中。後比喻天下人、事、物雖然各自分離，終究匯聚於一處。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>大數據匯總、趨勢所向。例如：「無論各小組使用何種語言，最終數據都要百川歸海，上傳到中央數據庫。」
+                        </div>
+                    </div>
+                    <!-- 5 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">5. 雷厲風行</span><span class="text-[10px] text-indigo-600 font-bold code-font">#05</span></div>
+                        <p class="text-xs text-slate-500">像雷霆那樣猛烈，像狂風那樣迅速。形容氣勢猛烈，執行任務迅速或辦事嚴格。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>高執行力、敏捷開發。例如：「項目經理雷厲風行地部署了新一輪測試，今天內必須完成所有測試。」
+                        </div>
+                    </div>
+                    <!-- 6 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">6. 杯水車薪</span><span class="text-[10px] text-indigo-600 font-bold code-font">#06</span></div>
+                        <p class="text-xs text-slate-500">以一杯水去撲滅一車柴草所燃起的火。比喻無濟於事。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>輸入資源與需求差距極大。例如：「相對於幾百G的內存洩漏，你清理這幾個K的緩存簡直是杯水車薪。」
+                        </div>
+                    </div>
+                    <!-- 7 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">7. 毛遂自薦</span><span class="text-[10px] text-indigo-600 font-bold code-font">#07</span></div>
+                        <p class="text-xs text-slate-500">比喻主動自我推薦，要求承擔某事。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>自告奮勇擔任負責人。例如：「在班長選舉中，小張毛遂自薦，主動提出要為大家服務。」
+                        </div>
+                    </div>
+                    <!-- 8 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">8. 閉月羞花</span><span class="text-[10px] text-indigo-600 font-bold code-font">#08</span></div>
+                        <p class="text-xs text-slate-500">形容女子容貌姣好，足使花、月為之退縮、失色。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>極致的美貌描寫。例如：「畫像中的女子閉月羞花，具有極高的審美價值。」
+                        </div>
+                    </div>
+                    <!-- 9 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">9. 杯盤狼藉</span><span class="text-[10px] text-indigo-600 font-bold code-font">#09</span></div>
+                        <p class="text-xs text-slate-500"><strong class="text-slate-700">狼藉：</strong>散亂的樣子。杯盤狼藉形容酒席完畢，杯盤散亂的情形。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>聚餐結束後的散亂狀態。例如：「宴會散去，餐桌上杯盤狼藉，服務員正在進行清理。」
+                        </div>
+                    </div>
+                    <!-- 10 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">10. 功虧一簣</span><span class="text-[10px] text-indigo-600 font-bold code-font">#10</span></div>
+                        <p class="text-xs text-slate-500">比喻一件事情由於差了最後一點力量而沒能圓滿完成。含有惋惜的意思。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>最後一步出錯導致前功盡棄。例如：「這個實驗眼看就要成功，卻因為最後一步溫度控制失準而功虧一簣。」
+                        </div>
+                    </div>
+                    <!-- 11 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">11. 滄海桑田</span><span class="text-[10px] text-indigo-600 font-bold code-font">#11</span></div>
+                        <p class="text-xs text-slate-500">大海變成陸地，陸地淪為大海。比喻世事無常，變化很快。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>歷史變遷、時過境遷。例如：「三十年後重回故鄉，眼前的繁華都市讓人深感滄海桑田。」
+                        </div>
+                    </div>
+                    <!-- 12 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">12. 有條不紊</span><span class="text-[10px] text-indigo-600 font-bold code-font">#12</span></div>
+                        <p class="text-xs text-slate-500">有條理，有次序，一點也不亂。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>極致的高效秩序。例如：「他把資料庫中的所有表格都整理得有條不紊，調取效率大幅提速。」
+                        </div>
+                    </div>
+                    <!-- 13 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">13. 草菅人命</span><span class="text-[10px] text-indigo-600 font-bold code-font">#13</span></div>
+                        <p class="text-xs text-slate-500"><strong class="text-slate-700">菅：</strong>野草。把人命視作野草，任意殘害人命。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>批判冷血殘酷。例如：「戰爭時期，反動統治者草菅人命，激起了平民的強烈反抗。」
+                        </div>
+                    </div>
+                    <!-- 14 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">14. 扣人心弦</span><span class="text-[10px] text-indigo-600 font-bold code-font">#14</span></div>
+                        <p class="text-xs text-slate-500">形容詩文、表演等很有感染力，使人心神激動。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>引人入勝的影視或表演。例如：「這部偵探小說的情節扣人心弦，讓人忍不住一口氣讀完。」
+                        </div>
+                    </div>
+                    <!-- 15 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">15. 癡人說夢</span><span class="text-[10px] text-indigo-600 font-bold code-font">#15</span></div>
+                        <p class="text-xs text-slate-500">比喻人憑著自己的荒唐想像瞎說亂語，或想入非非，說話荒誕。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>批判不切實際的幻想。例如：「在不奠定任何基礎的前提下妄想考滿分，簡直是癡人說夢。」
+                        </div>
+                    </div>
+                    <!-- 16 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">16. 字斟句酌</span><span class="text-[10px] text-indigo-600 font-bold code-font">#16</span></div>
+                        <p class="text-xs text-slate-500">對每一字每一句都仔細推敲、琢磨。形容說話、寫文章態度慎重，反覆考慮字句是否恰當。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>嚴謹寫作、精密修辭。例如：「這份涉外條約必須字斟句酌，一個標點符號都不能出差錯。」
+                        </div>
+                    </div>
+                    <!-- 17 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">17. 昭然若揭</span><span class="text-[10px] text-indigo-600 font-bold code-font">#17</span></div>
+                        <p class="text-xs text-slate-500"><strong class="text-slate-700">昭然：</strong>明顯貌；<strong class="text-slate-700">揭：</strong>高舉。形容真相顯露得清清楚楚，也形容明白清楚。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>陰謀暴露、真相大白。例如：「他企圖篡改實驗數據的行為在日誌記錄面前昭然若揭。」
+                        </div>
+                    </div>
+                    <!-- 18 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">18. 夜郎自大</span><span class="text-[10px] text-indigo-600 font-bold code-font">#18</span></div>
+                        <p class="text-xs text-slate-500">比喻見識少而妄自尊大。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>孤陋寡聞、狂妄自傲。例如：「他只懂一點基礎語法就看不起業界專家，真是夜郎自大。」
+                        </div>
+                    </div>
+                    <!-- 19 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">19. 穿鑿附會</span><span class="text-[10px] text-indigo-600 font-bold code-font">#19</span></div>
+                        <p class="text-xs text-slate-500">憑空杜撰，隨意牽強湊合。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>缺乏因果關係的牽強關聯。例如：「把氣候變暖與代碼中的 Bug 強行聯想在一起，簡直是穿鑿附會。」
+                        </div>
+                    </div>
+                    <!-- 20 -->
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/65 space-y-2">
+                        <div class="flex justify-between items-center"><span class="font-bold text-slate-900 text-sm">20. 含沙射影</span><span class="text-[10px] text-indigo-600 font-bold code-font">#20</span></div>
+                        <p class="text-xs text-slate-500">比喻說話時用影射的方式暗中攻擊或中傷別人。</p>
+                        <div class="p-2 bg-white rounded border border-slate-100 text-[10px] text-slate-400">
+                            <strong>邏輯場景：</strong>暗中諷刺指桑罵槐。例如：「他在會上雖然沒指名道姓，但明眼人一聽就知道他在含沙射影。」
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 名言名句 6-10 深度剖析 -->
+            <div class="academic-card p-6">
+                <div class="border-b border-slate-200 pb-4 mb-6 flex justify-between items-center">
+                    <h2 class="text-lg font-black text-slate-900 flex items-center gap-2">
+                        <span class="text-indigo-600">■</span> 精選名言名句深度剖析（第 6 至 10 條）
+                    </h2>
+                    <span class="text-xs text-slate-400 code-font bg-slate-100 px-2.5 py-1 rounded">相片：1000029690.jpg</span>
+                </div>
+
+                <div class="space-y-4 text-xs">
+                    <!-- 6 -->
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
+                            <span class="font-bold text-slate-900 text-sm">6. 「先天下之憂而憂，後天下之樂而樂。」 ── 范仲淹《岳陽樓記》</span>
+                            <span class="text-[10px] bg-slate-200 px-2 py-0.5 rounded text-slate-600 font-bold code-font">系統思維：全局優先級權重控制</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">
+                            <strong>深層解釋：</strong>在全局利益（天下人）遭遇系統風險（憂慮）之前，政治家就必須先預警並承擔起調試義務；而在全局系統達成最優狀態（樂）之後，個人才享用分配到的利潤。
+                        </p>
+                        <p class="text-indigo-600 font-medium bg-white p-2.5 rounded border border-slate-100">
+                            💡 <strong>理科生邏輯印腦法：</strong>這是一個「最大化社會安全係數」的控制算法。領導者先執行「最壞情景準備（憂）」，並將個人的幸福回饋「推遲到最後（後樂）」，以保障全域系統的最高穩定性。
+                        </p>
+                    </div>
+
+                    <!-- 7 -->
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
+                            <span class="font-bold text-slate-900 text-sm">7. 「勿以善小而不為，勿以惡小而為之。」 ── 朱熹《朱子家訓》</span>
+                            <span class="text-[10px] bg-slate-200 px-2 py-0.5 rounded text-slate-600 font-bold code-font">系統思維：微量誤差的累積效應</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">
+                            <strong>深層解釋：</strong>不要因為一項善行微小（例如優化 1 行無效代碼）就覺得沒必要去做；也不要因為一項惡行微小（例如寫一個極隱蔽的 Bug）就覺得無傷大雅進而放任。
+                        </p>
+                        <p class="text-indigo-600 font-medium bg-white p-2.5 rounded border border-slate-100">
+                            💡 <strong>理科生邏輯印腦法：</strong>這與微積分和混沌理論極其契合。微小的誤差 Δx 在反覆運行無限次的高頻遞歸系統中，會通過連鎖反饋機制，導致整個系統發生災難性的崩潰（惡小為之 ──→ 系統崩塌）或指數級的優化（善小不輟 ──→ 卓越）。
+                        </p>
+                    </div>
+
+                    <!-- 8 -->
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
+                            <span class="font-bold text-slate-900 text-sm">8. 「非淡泊無以明志，非寧靜無以致遠。」 ── 諸葛亮《誡子書》</span>
+                            <span class="text-[10px] bg-slate-200 px-2 py-0.5 rounded text-slate-600 font-bold code-font">系統思維：抗噪聲濾波與訊號保真</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">
+                            <strong>深層解釋：</strong>不追求名利、生活簡單才能明確志向；不排除雜念、內心寧靜就無法實現遠大理想。
+                        </p>
+                        <p class="text-indigo-600 font-medium bg-white p-2.5 rounded border border-slate-100">
+                            💡 <strong>理科生邏輯印腦法：</strong>「淡泊」與「寧靜」是系統的<strong>濾波器</strong>。當環境充斥著高頻噪聲（名利、物慾、雜念）時，如果不進行抗噪干預，訊號的保真度（志向）就會徹底失真，導致系統的能量向外無序發散，無法在特定方向（致遠）上實現遠距離傳輸。
+                        </p>
+                    </div>
+
+                    <!-- 9 -->
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
+                            <span class="font-bold text-slate-900 text-sm">9. 「山重水複疑無路，柳暗花明又一村。」 ── 陸游《遊山西村》</span>
+                            <span class="text-[10px] bg-slate-200 px-2 py-0.5 rounded text-slate-600 font-bold code-font">系統思維：非線性系統的突變相變</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">
+                            <strong>深層解釋：</strong>比喻遭遇重重死結與瓶頸（多重維度的重疊阻礙），看似系統已經進入死鎖狀態（無路可走）；但只要不中斷演進，在某個臨界點系統會發生「相變」，突然切換到一片豁然開朗的全新空間。
+                        </p>
+                        <p class="text-indigo-600 font-medium bg-white p-2.5 rounded border border-slate-100">
+                            💡 <strong>理科生邏輯印腦法：</strong>類似於在尋求全局最優解時陷入了「局部極值」，四周都是高牆（山重水複）。如果不中斷迭代，加入隨機擾動或堅持搜索，算法終將越過勢壘，進入到一個更寬廣、最優的「全局極值（柳暗花明又一村）」。
+                        </p>
+                    </div>
+
+                    <!-- 10 -->
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
+                            <span class="font-bold text-slate-900 text-sm">10. 「落其實者思其樹，飲其流者懷其源。」 ── 庾信《徵調曲》</span>
+                            <span class="text-[10px] bg-slate-200 px-2 py-0.5 rounded text-slate-600 font-bold code-font">系統思維：父類依賴與對象回溯調用</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">
+                            <strong>深層解釋：</strong>享受結果（吃到了果實，喝到了河水）時，大腦必須要回溯引導至產生該結果的源頭（結出實子的樹，流出河水的泉源）。強調感恩、不忘根本。
+                        </p>
+                        <p class="text-indigo-600 font-medium bg-white p-2.5 rounded border border-slate-100">
+                            💡 <strong>理科生邏輯印腦法：</strong>在面向對象編程中，任何一個子類實例（果實/流水）要能正常運作，都不能斷開與其父類、構造函數及初始化基底（樹/源）的連接。如果一個對象忘記了它的「父類依賴（懷其源）」，系統就會發生內存迷失，導致不穩定。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 2 互動測驗 -->
+            <div class="p-6 bg-slate-900 text-slate-100 rounded-2xl border border-slate-800">
+                <h3 class="text-sm font-bold text-emerald-400 code-font mb-4">⚙️ [PAGE_2_DIAGNOSTICS] 成語與名句檢測區</h3>
+                <div class="space-y-6">
+                    <div>
+                        <p class="text-sm">1. 雖然某項資助資金相對於高昂的研究成本僅僅是（ A ），但項目組深信（ B ），只要持之以恆，終能取得突破。括號處應分別填入：</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">
+                            <button onclick="checkAnalyse(2, 'A', false, '診斷錯誤！「一竅不通」指完全不懂，「穿鑿附會」指牽強凑合。這兩者在語意上完全不符合資金與工程累積的情景。')" class="btn-p2-1 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">A. (A)一竅不通 / (B)穿鑿附會</button>
+                            <button onclick="checkAnalyse(2, 'B', true, '正確！(A)「杯水車薪」比喻無濟於事，形容資助微薄與高昂成本的巨大反差；(B)「勿以善小而不為，勿以惡小而為之」強調微小善行的累積效應。')" class="btn-p2-1 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">B. (A)杯水車薪 / (B)勿以善小而不為</button>
+                            <button onclick="checkAnalyse(2, 'C', false, '診斷錯誤！「有條不紊」形容次序有條理，「癡人說夢」比喻想入非非，說話荒誕。不符合本題情景。')" class="text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">C. (A)有條不紊 / (B)癡人說夢</button>
+                        </div>
+                    </div>
+                    <div id="diag-p2" class="hidden p-4 bg-slate-950 rounded-lg text-xs font-mono text-slate-300 border border-slate-800"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== PAGE 3: 合成詞與詞組結構學 ==================== -->
+        <div id="page3" class="tab-content hidden space-y-8">
+            <div class="academic-card p-6">
+                <div class="border-b border-slate-200 pb-4 mb-6 flex justify-between items-center">
+                    <h2 class="text-lg font-black text-slate-900 flex items-center gap-2">
+                        <span class="text-indigo-600">■</span> 漢語實體：合成詞與詞組（短語）定義對比
+                    </h2>
+                    <span class="text-xs text-slate-400 code-font bg-slate-100 px-2.5 py-1 rounded">結構模型解析</span>
+                </div>
+
+                <!-- 嚴謹概念定義與 Debugger 陷阱 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8 text-xs">
+                    <div class="p-4 bg-indigo-50/50 rounded-lg border border-indigo-100 space-y-2">
+                        <span class="font-bold text-indigo-700 block mb-1">1. 合成詞 (Compound Word)</span>
+                        <p class="text-slate-600 leading-relaxed">
+                            由兩個或多個「語素」（最小音義結合體）緊密耦合而成的詞。它在內存中佔用<strong>單一語法槽（Token）</strong>，其內部的語素不能被隨意拆分、插入其他成分。
+                        </p>
+                        <p class="text-indigo-900 font-semibold bg-white p-2 rounded">
+                            ⚠️ <strong>Debugger 避坑指南：</strong>如果將其拆分（如「地震」拆為「地正在震」），它就退化成了臨時性的短語關係。
+                        </p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 space-y-2">
+                        <span class="font-bold text-slate-700 block mb-1">2. 詞組/短語 (Phrase)</span>
+                        <p class="text-slate-600 leading-relaxed">
+                            由多個語法上具備獨立指標的「實詞」臨時組合而成的單元。結構具備<strong>高度鬆散性、可插入性</strong>。
+                        </p>
+                        <p class="text-slate-700 font-semibold bg-white p-2 rounded">
+                            ⚠️ <strong>Debugger 避坑指南：</strong>在「修理電腦」中，我們可以輕易插入助詞「修理了電腦」、「修理着電腦」，結構不崩潰，證明這是詞組而非合成詞。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 五大語意結構對照矩陣與「深剖辨析」 -->
+                <div class="space-y-6">
+                    <!-- 並列 -->
+                    <div class="p-5 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-3">
+                        <div class="flex justify-between border-b border-slate-200 pb-2">
+                            <span class="font-bold text-slate-800 text-sm">並列關係（聯合結構）</span>
+                            <span class="text-slate-400 code-font">邏輯門：對稱與門 (AND) | 交換律 A × B = B × A</span>
+                        </div>
+                        <p class="text-slate-600">前後兩部分在語義上無修飾與支配，各佔 50% 權重。</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="p-3 bg-white rounded border border-slate-150 shadow-sm"><strong class="text-indigo-700 block mb-1">合成詞範例</strong>聲音、美麗、推敲、國家、朋友、阡陌</div>
+                            <div class="p-3 bg-white rounded border border-slate-150 shadow-sm"><strong class="text-indigo-700 block mb-1">詞組範例</strong>老師和學生、唱歌跳舞、你與我</div>
+                        </div>
+                        <div class="p-3 bg-slate-100 rounded text-[11px] text-slate-600 leading-relaxed">
+                            🔍 <strong>深剖辨析（交換律驗證）：</strong>「美麗」由「美」和「麗」組成，兩者皆為形容詞且同義，交換前後順序依然完全對稱。手寫筆記中的「阡陌」同理，阡和陌都是指田間小路（南北為阡，東西為陌），平行並列。
+                        </div>
+                    </div>
+
+                    <!-- 偏正 -->
+                    <div class="p-5 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-3">
+                        <div class="flex justify-between border-b border-slate-200 pb-2">
+                            <span class="font-bold text-slate-800 text-sm">偏正關係</span>
+                            <span class="text-slate-400 code-font">邏輯門：單向裝飾器模式 (Decorator) | Modifier(Base)</span>
+                        </div>
+                        <p class="text-slate-600">前一部分限制或修飾後一部分。中心語在後，修飾語在前。</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="p-3 bg-white rounded border border-slate-150 shadow-sm"><strong class="text-indigo-700 block mb-1">合成詞範例</strong>紅花、大衣、狂歡、熱愛、新房</div>
+                            <div class="p-3 bg-white rounded border border-slate-150 shadow-sm"><strong class="text-indigo-700 block mb-1">詞組範例</strong>一碗熱湯、認真地溫習、初二級的學生</div>
+                        </div>
+                        <div class="p-3 bg-slate-100 rounded text-[11px] text-slate-600 leading-relaxed">
+                            🔍 <strong>深剖辨析（特徵過濾）：</strong>在「紅花」中，「紅（偏）」是修飾限定特徵，「花（正）」是中心語體系。它過濾了黃花、白花，只保留紅花這一子集。在「認真地溫習」中，「認真」修飾的是行為「溫習」的態度。
+                        </div>
+                    </div>
+
+                    <!-- 主謂 -->
+                    <div class="p-5 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-3">
+                        <div class="flex justify-between border-b border-slate-200 pb-2">
+                            <span class="font-bold text-slate-800 text-sm">主謂關係</span>
+                            <span class="text-slate-400 code-font">邏輯門：主體聲明與斷言 (Subject-Assert) | Subject ──→ Predicate</span>
+                        </div>
+                        <p class="text-slate-600">前一部分是陳述的物理實體（主），後一部分是對該實體狀態或動作的斷言陳述（謂）。</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="p-3 bg-white rounded border border-slate-150 shadow-sm"><strong class="text-indigo-700 block mb-1">合成詞範例</strong>地震、性急、心慌、兵變、夏至、眼熟</div>
+                            <div class="p-3 bg-white rounded border border-slate-150 shadow-sm"><strong class="text-indigo-700 block mb-1">詞組範例</strong>精神抖擻、大會開始、心情舒暢</div>
+                        </div>
+                        <div class="p-3 bg-slate-100 rounded text-[11px] text-slate-600 leading-relaxed">
+                            🔍 <strong>深剖辨析（主賓區分除錯）：</strong>
+                            為什麼「眼熟」是主謂，而「看書」是動賓？
+                            <br>• 「眼熟」中，主體是名詞<strong>「眼」</strong>，後面是形容詞<strong>「熟」</strong>（眼看起來很熟悉），符合「主體 + 怎麼樣」的主謂結構。
+                            <br>• 很多同學容易把「眼熟」誤判為偏正（眼部很熟）。請記住偏正中「偏」必須起修飾限制作用，而「眼」在語意上絕非修飾「熟」，而是被陳述的主體。
+                        </div>
+                    </div>
+
+                    <!-- 動賓 -->
+                    <div class="p-5 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-3">
+                        <div class="flex justify-between border-b border-slate-200 pb-2">
+                            <span class="font-bold text-slate-800 text-sm">動賓關係（支配結構）</span>
+                            <span class="text-slate-400 code-font">邏輯門：方法與傳入參數 (Method-Param) | Action(Target)</span>
+                        </div>
+                        <p class="text-slate-600">前一部分是動作方法（動），後一部分是接受該方法操縱的對象實體（賓）。</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="p-3 bg-white rounded border border-slate-150 shadow-sm"><strong class="text-indigo-700 block mb-1">合成詞範例</strong>鼓掌、傷心、看書、動員、拔河</div>
+                            <div class="p-3 bg-white rounded border border-slate-150 shadow-sm"><strong class="text-indigo-700 block mb-1">詞組範例</strong>修理電腦、熱愛大自然、打籃球</div>
+                        </div>
+                        <div class="p-3 bg-slate-100 rounded text-[11px] text-slate-600 leading-relaxed">
+                            🔍 <strong>深剖辨析（支配力檢測）：</strong>在「鼓掌」中，「鼓」是動詞（擊打、拍擊），「掌」是名詞（手掌）。動詞「鼓」將支配力投射在對象「掌」上，構成完美的動支配賓關係。
+                        </div>
+                    </div>
+
+                    <!-- 後補 -->
+                    <div class="p-5 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-3">
+                        <div class="flex justify-between border-b border-slate-200 pb-2">
+                            <span class="font-bold text-slate-800 text-sm">後補關係（補充結構）</span>
+                            <span class="text-slate-400 code-font">邏輯門：狀態與反饋補償 (Base-Complement) | Action [Feedback]</span>
+                        </div>
+                        <p class="text-slate-600">前一部分是核心動作或狀態，後一部分對前一部分的結果、趨向、程度進行定性/定量反饋補償。</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="p-3 bg-white rounded border border-slate-150 shadow-sm"><strong class="text-indigo-700 block mb-1">合成詞範例</strong>提高、放大、說清、看懂、降低</div>
+                            <div class="p-3 bg-white rounded border border-slate-150 shadow-sm"><strong class="text-indigo-700 block mb-1">詞組範例</strong>跑得飛快、洗得乾乾淨淨、高興得跳起來</div>
+                        </div>
+                        <div class="p-3 bg-slate-100 rounded text-[11px] text-slate-600 leading-relaxed">
+                            🔍 <strong>深剖辨析（「得」字與方向指針）：</strong>後補關係最黃金的物理標誌就是結構助詞<strong>「得」</strong>。凡是遇到「動詞/形容詞 + 得 + [解釋性成分]」，在 95% 以上的語境中，該後置組件必定是<strong>補語</strong>。在「高興得跳起來」中，中心詞是狀態「高興」，「跳起來」則是對高興程度的定量反饋。
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 3 互動測驗 -->
+            <div class="p-6 bg-slate-900 text-slate-100 rounded-2xl border border-slate-800">
+                <h3 class="text-sm font-bold text-emerald-400 code-font mb-4">⚙️ [PAGE_3_DIAGNOSTICS] 合成詞與詞組邏輯測試</h3>
+                <div class="space-y-6">
+                    <div>
+                        <p class="text-sm">1. 請判定手寫筆記中「眼熟」、「阡陌」和「看懂」這三個語意實例的結構邏輯。下列判定樹完全正確的是？</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">
+                            <button onclick="checkAnalyse(5, 'A', false, '診斷錯誤！「看懂」並非動賓關係。「懂」是動作「看」的結果補充，屬於後補關係。')" class="btn-p3-2 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">A. 眼熟：並列關係 | 阡陌：並列關係 | 看懂：動賓關係</button>
+                            <button onclick="checkAnalyse(5, 'B', false, '診斷錯誤！「眼熟」的「眼」是被陳述的名詞主體，非修飾性偏正；「阡陌」是南北與東西小路的平等聯合，非動賓關係。')" class="btn-p3-2 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">B. 眼熟：偏正關係 | 阡陌：動賓關係 | 看懂：後補關係</button>
+                            <button onclick="checkAnalyse(5, 'C', true, '正確！眼熟（眼名詞主體＋熟狀態陳述）為主謂；阡陌（對稱平行路網）為並列；看懂（動作＋結果反饋）為後補。三者完美契合！')" class="btn-p3-2 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">C. 眼熟：主謂關係 | 阡陌：並列關係 | 看懂：後補關係</button>
+                        </div>
+                    </div>
+                    <div id="diag-p3" class="hidden p-4 bg-slate-950 rounded-lg text-xs font-mono text-slate-300 border border-slate-800"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== PAGE 4: 主謂賓、定狀補 ==================== -->
+        <div id="page4" class="tab-content hidden space-y-8">
+            <div class="academic-card p-6">
+                <div class="border-b border-slate-200 pb-4 mb-6 flex justify-between items-center">
+                    <h2 class="text-lg font-black text-slate-900 flex items-center gap-2">
+                        <span class="text-indigo-600">■</span> 單句成分剖析（主謂賓與定狀補公式）
+                    </h2>
+                    <span class="text-xs text-slate-400 code-font bg-slate-100 px-2.5 py-1 rounded">語法依存邏輯</span>
+                </div>
+
+                <!-- 語意層級核心公式 -->
+                <div class="p-6 bg-slate-955 bg-black rounded-xl text-center mb-8 border border-slate-850">
+                    <span class="text-xs text-slate-500 block mb-2 font-mono">[ 漢語單句成分標準抽象公式 ]</span>
+                    <p class="text-base sm:text-lg md:text-xl font-mono tracking-wider text-slate-100 flex flex-wrap justify-center items-center gap-2">
+                        <span class="text-amber-400">[狀語]</span> 
+                        <span class="text-emerald-400">(定語)</span> 
+                        <span class="text-rose-500 underline decoration-2 underline-offset-4 font-bold">主語</span> 
+                        <span class="text-slate-500">||</span> 
+                        <span class="text-amber-400">[狀語]</span> 
+                        <span class="text-indigo-400 border-b-2 border-indigo-500 font-bold">謂語</span> 
+                        <span class="text-yellow-400">&lt;補語&gt;</span> 
+                        <span class="text-emerald-400">(定語)</span> 
+                        <span class="double-underline text-cyan-400 font-bold">賓語</span>
+                    </p>
+                    <p class="text-[10px] text-slate-500 mt-3">* 雙下劃線代表賓語。主謂賓組成句子基本主幹，定狀補充當附加枝葉。</p>
+                </div>
+
+                <!-- 各部分組件功能、位置與除錯判定 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-slate-600">
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 space-y-4 shadow-sm">
+                        <span class="font-bold text-slate-800 text-sm block border-b border-slate-200 pb-1.5">1. 骨架組件（句子核心）</span>
+                        <div class="space-y-3">
+                            <div>
+                                <strong class="text-rose-600 block text-xs">● 主語 (Subject)：</strong>
+                                <p class="mt-0.5">句子的發起者 or 陳述主體。通常回答「誰」或「什麼」。通常由名詞性成分充當。</p>
+                                <p class="text-[11px] text-indigo-600 italic">識別技巧：主語在整個句子的核心位置（謂語前）。如果是複雜複句，先縮句找到主要主體。</p>
+                            </div>
+                            <div>
+                                <strong class="text-indigo-600 block text-xs">● 謂語 (Predicate)：</strong>
+                                <p class="mt-0.5">對主語狀態、行為、斷言的具體陳述，說明主語「做什麼」或「怎麼樣」。多為動詞、形容詞。</p>
+                                <p class="text-[11px] text-indigo-600 italic">識別技巧：句子中最關鍵、能量最強的動態動作就是謂語。</p>
+                            </div>
+                            <div>
+                                <strong class="text-cyan-600 block text-xs">● 賓語 (Object)：</strong>
+                                <p class="mt-0.5">動詞謂語支配、牽涉、關聯的終端接收者。多為名詞、代詞。</p>
+                                <p class="text-[11px] text-indigo-600 italic">識別技巧：跟在及物動詞後面，回答「做『甚麼』」或「看見『甚麼』」。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 space-y-4 shadow-sm">
+                        <span class="font-bold text-slate-800 text-sm block border-b border-slate-200 pb-1.5">2. 枝葉組件（修飾成分）</span>
+                        <div class="space-y-3">
+                            <div>
+                                <strong class="text-emerald-600 block text-xs">● 定語 (Attributive) ── ( ) 括號：</strong>
+                                <p class="mt-0.5">修飾主語和賓語（名詞）。限制其數量、屬性或邊界。常用語助詞<strong>「的」</strong>引導。</p>
+                                <p class="text-[11px] text-slate-500 italic">例：(高尚的) 人、(一堂) 精彩的語文課。</p>
+                                <p class="text-[11px] text-rose-600 font-medium">⚠️ 除錯防坑：只要看到「名詞」前的修飾成分，不論多複雜，絕對是定語！</p>
+                            </div>
+                            <div>
+                                <strong class="text-amber-600 block text-xs">● 狀語 (Adverbial) ── [ ] 括號：</strong>
+                                <p class="mt-0.5">修飾限制謂語（動詞、形容詞）。置於謂語前。常帶結構助詞<strong>「地」</strong>，或表時間、地點、語氣等。</p>
+                                <p class="text-[11px] text-slate-500 italic">例：[高興地] 歡呼、[在中國歷史上] 創立、[昨天] 出發。</p>
+                                <p class="text-[11px] text-rose-600 font-medium">⚠️ 除錯防坑：放在動詞前面的修飾成分，絕對是狀語！時間、地點、頻率均在此列。</p>
+                            </div>
+                            <div>
+                                <strong class="text-yellow-600 block text-xs">● 補語 (Complement) ── &lt; &gt; 括號：</strong>
+                                <p class="mt-0.5">補充說明謂語（動詞、形容詞）的狀態、結果或次數。置於謂語後。常帶<strong>「得」</strong>字。</p>
+                                <p class="text-[11px] text-slate-500 italic">例：洗得 &lt;乾淨&gt;、讚揚了 &lt;三次&gt;。</p>
+                                <p class="text-[11px] text-rose-600 font-medium">⚠️ 除錯防坑：放在動詞後面的補充說明成分，絕對是補語！常含動量詞（如三次）。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 經典例句解析樹 -->
+                <div class="mt-8 p-5 bg-slate-50 rounded-xl border border-slate-200 text-xs space-y-4">
+                    <span class="font-bold text-slate-800 block text-xs border-b border-slate-200 pb-1">例句依賴關係調試與深度分析：</span>
+                    
+                    <div class="bg-white p-4 rounded border border-slate-200 shadow-sm">
+                        <p class="leading-relaxed mb-4 text-sm">
+                            <strong>例句一：</strong>[昨天]，(初二級的) <span class="text-rose-600 underline font-bold">同學</span> [都] <span class="text-indigo-600 border-b border-indigo-500 font-bold">聽</span> &lt;懂&gt; 了 (這堂) 精彩的 <span class="double-underline text-cyan-600 font-bold">語文課</span>。
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-slate-500 leading-relaxed">
+                            <div>
+                                <span class="font-bold text-slate-700 block mb-1">主幹提取路徑：</span>
+                                1. 第一步：過濾時間狀語 `[昨天]`、程度狀語 `[都]`。<br>
+                                2. 第二步：過濾修飾名詞的定語 `(初二級的)`、`(這堂)` 和 `精彩的`。<br>
+                                3. 第三步：過濾後置結果補語 `&lt;懂&gt;`。<br>
+                                <strong>提取結果：同學（主）聽（謂）語文課（賓）。</strong>
+                            </div>
+                            <div>
+                                <span class="font-bold text-slate-700 block mb-1">為甚麼「懂」是補語，不是賓語？</span>
+                                很多理科同學會想，「懂」是一個結果啊，難道不是動作支配的對象嗎？
+                                <br>非也！動作支配的對象是「語文課」（聽的是什麼？聽的是語文課）。而「懂」是對「聽」這個動作最終反饋的狀態說明（聽的結果是懂了），它緊緊依附在動詞後面。所以「懂」是補語。
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 4 互動測驗 -->
+            <div class="p-6 bg-slate-900 text-slate-100 rounded-2xl border border-slate-800">
+                <h3 class="text-sm font-bold text-emerald-400 code-font mb-4">⚙️ [PAGE_4_DIAGNOSTICS] 句子成分邏輯測試</h3>
+                <div class="space-y-6">
+                    <div>
+                        <p class="text-sm">1. 在單句「校長 [高興地] 讚揚了 &lt;三次&gt; (獲獎的) 學生。」中，尖括號 &lt; &gt; 括起來的「三次」和圓括號 ( ) 的「獲獎的」分別充當甚麼成分？</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">
+                            <button onclick="checkAnalyse(6, 'A', true, '正確！三次位於動詞讚揚之後，補充說明次數，是補語；獲獎的修飾名詞學生，是定語。')" class="btn-p4-1 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">A. 補語 / 定語</button>
+                            <button onclick="checkAnalyse(6, 'B', false, '錯誤。三次位於動詞後面，不是放在動詞前面，不能是狀語。')" class="btn-p4-1 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">B. 狀語 / 定語</button>
+                            <button onclick="checkAnalyse(6, 'C', false, '錯誤。獲獎的帶有「的」字並修飾名詞，不可能充當狀語（狀語通常帶有「地」）。')" class="text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">C. 補語 / 狀語</button>
+                        </div>
+                    </div>
+                    <hr class="border-slate-800">
+                    <div>
+                        <p class="text-sm">2. 下列句子中，主幹提取（將所有定狀補修飾成份全部濾除後剩下的骨架）完全正確的一項是？</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">
+                            <button onclick="checkAnalyse(7, 'A', false, '主幹提取不乾淨！「非常」是副詞作狀語，「偉大的」是定語，均應過濾，核心主幹應僅保留「長城是奇蹟」。')" class="btn-p4-2 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">A. 在中國歷史上，長城是非常偉大的奇蹟。 ──→ 主幹：長城是偉大奇蹟。</button>
+                            <button onclick="checkAnalyse(7, 'B', true, '正確！「在中國歷史上」是狀語，「非常」是狀語，「偉大的」是定語。全部剔除後，主幹只剩長城（主）是（謂）奇蹟（賓）。')" class="btn-p4-2 text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">B. 在中國歷史上，長城是非常偉大的奇蹟。 ──→ 主幹：長城是奇蹟。</button>
+                            <button onclick="checkAnalyse(7, 'C', false, '過濾出錯。「將軍俑和武士俑」這兩部分是並列的主語，不能隨意刪減。')" class="text-left bg-slate-800 hover:bg-slate-750 p-3 rounded-lg text-xs border border-slate-700">C. 將軍俑和武士俑吸引了無數遊客。 ──→ 主幹：將軍俑吸引遊客。</button>
+                        </div>
+                    </div>
+                    <div id="diag-p4" class="hidden p-4 bg-slate-950 rounded-lg text-xs font-mono text-slate-300 border border-slate-800"></div>
+                </div>
+            </div>
+
+            <!-- ✨ AI 句子分析與 Debug 區域 -->
+            <div class="academic-card p-6 border-indigo-300 bg-gradient-to-br from-white to-slate-50">
+                <h2 class="text-lg font-black text-indigo-900 flex items-center gap-2 mb-2">
+                    <span>✨</span> AI 智能句子成分分析 &amp; Debug 平台
+                </h2>
+                <p class="text-xs text-slate-500 mb-4">輸入您想要分析的任何複雜中文句子，AI 語法編譯器將為您即時標記主謂賓、定狀補：</p>
+                <div class="space-y-4">
+                    <div class="flex gap-2">
+                        <input type="text" id="ai-parser-input" placeholder="例如：勤奮的同學們在明亮的課室裡認真地複習着高難度的漢語語法。" class="flex-grow p-3 text-xs bg-white border border-slate-300 rounded-lg focus:outline-none focus:border-indigo-500">
+                        <button onclick="parseSentenceWithAI()" id="btn-ai-parser" class="px-5 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg text-xs font-bold transition">
+                            ✨ 運行語意編譯
+                        </button>
+                    </div>
+                    <div id="ai-parser-response" class="hidden p-4 rounded-lg text-xs leading-relaxed border bg-white shadow-inner"></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 py-6 text-center text-xs text-slate-400 code-font">
+        <p>© 2026 CHINESE COMPILER v2.5 | Academic Edition</p>
+    </footer>
+
+    <!-- 邏輯腳本與 AI 診斷日誌 -->
+    <script>
+        function switchTab(pageId) {
+            // 隱藏全部
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('block'));
+
+            // 顯示當前
+            const target = document.getElementById(pageId);
+            target.classList.remove('hidden');
+            target.classList.add('block');
+
+            // 移除導航按鈕狀態
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('bg-indigo-600', 'text-white');
+                btn.classList.add('bg-white', 'text-slate-600', 'hover:bg-slate-50');
+            });
+
+            const activeBtn = document.getElementById('btn-' + pageId);
+            activeBtn.classList.add('bg-indigo-600', 'text-white');
+            activeBtn.classList.remove('bg-white', 'text-slate-600', 'hover:bg-slate-50');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // AI 診斷日誌輸出數據
+        const diagnosticDatabase = {
+            '1_true': "✅ 運行反饋：[COMPILE SUCCESS] 阡陌為「南阡東陌」（二維交叉坐標路網），故屬於並列關係。描述說明詳細敘述將軍俑等神態與動作，突顯栩栩如生的動態感；引用說明則藉由雕塑專家的口，實證「傳統泥塑法」的繼承與高超藝術，增強學術客觀性。完全對應！",
+            '1_false': "❌ 診斷報告：[ERROR_ILLEGAL_POINTER] 詞解出錯。厖眉代表長壽老人，駟馬代表四匹馬拉車（高速度輸出）。習慣說的主旨是「學貴慎始」，而桃花源記結尾的「遂迷不復得路」是用來簡述理想社會在黑暗現實中不可得的宿命，絕非地理導航損壞。",
+            '2_true': "✅ 運行反饋：[COMPILE SUCCESS] 「杯水車薪」完美形容研究經費與高昂總成本之間的巨大差距。後句中，對於微小投入在長跑系統中可能引發的連鎖突變，最契合的正是諸葛亮或朱熹關於「微小偏差在長時間遞歸演進中的質變效應（勿以善小而不為）」。",
+            '2_false': "❌ 診斷報告：[ERROR_PARAMETER_MISMATCH] 成語詞義與場景不兼容。一竅不通指一點也不懂，穿鑿附會指牽強凑合。這兩者無法對應「資金微薄與長期持之以恆」的邏輯閉環。",
+            '5_true': "✅ 運行反饋：[COMPILE SUCCESS] 眼熟（眼主體 + 熟狀態陳述）為主謂結構；阡陌（對稱平行小路）為並列結構；看懂（動作 + 結果反饋，懂是對看的補充）為後補結構。三者判定完全吻合底層語法模型！",
+            '5_false': "❌ 診斷報告：[ERROR_GRAMMAR_EXCEPTION] 結構判定有誤。請特別注意：動賓結構中，動詞後面必須接「支配的對象」（如看書，書是被看的主體）。而「懂」並不是「看」支配的對象，而是「看」這個動作所反饋的結果，所以「看懂」是後補，不是動賓。請溫習第3分頁的後補關係深剖。",
+            '6_true': "✅ 運行反饋：[COMPILE SUCCESS] 三次位於動詞讚揚之後，補充說明次數，是補語；獲獎的修飾名詞學生，是定語。結構分析樹調試成功，無任何語法漏洞！",
+            '6_false': "❌ 診斷報告：[ERROR_LEAF_NODE_MISMATCH] 狀語不能出現在動詞後面（三次在讚揚後，所以不是狀語）；定語也不能修飾動詞或副詞。請牢記公式：名詞前面的修飾成分是定語，動詞後面的補充說明是補語！",
+            '7_true': "✅ 運行反饋：[COMPILE SUCCESS] 「在中國歷史上」是狀語，「非常」是狀語，「偉大的」是定語。全部剔除後，主幹只剩長城（主）是（謂）奇蹟（賓）。主幹提取邏輯完全無誤！",
+            '7_false': "❌ 診斷報告：[ERROR_MAIN_TRUNK_OVERFLOW] 主幹提取不乾淨！「非常」是副詞作狀語，「偉大的」是定語，這兩者都屬於修飾枝葉，提取主幹時必須被過濾，否則在語法棧中會發生溢出。請溫習第四頁的主幹提取解析。"
+        };
+
+        function checkAnalyse(qNum, option, isCorrect, errorExplanation) {
+            let targetDiagId = '';
+            let dbKey = '';
+
+            // 判斷題號對應的診斷區
+            if (qNum === 1) { targetDiagId = 'diag-p1'; dbKey = isCorrect ? '1_true' : '1_false'; }
+            else if (qNum === 2) { targetDiagId = 'diag-p2'; dbKey = isCorrect ? '2_true' : '2_false'; }
+            else if (qNum === 5) { targetDiagId = 'diag-p3'; dbKey = isCorrect ? '5_true' : '5_false'; }
+            else if (qNum === 6) { targetDiagId = 'diag-p4'; dbKey = isCorrect ? '6_true' : '6_false'; }
+            else if (qNum === 7) { targetDiagId = 'diag-p4'; dbKey = isCorrect ? '7_true' : '7_false'; }
+
+            const terminal = document.getElementById(targetDiagId);
+            terminal.classList.remove('hidden');
+            terminal.innerHTML = '';
+
+            let logs = [
+                `[SYSTEM_DIAGNOSTICS] 正在啟動語意語法校驗分析組件...`,
+                `[TOKEN_SCANNER] 檢索並解析選擇項: Option ${option}...`,
+                `[RESOLVING] 正在匹配課堂依賴樹與邏輯相容性...`
+            ];
+
+            let index = 0;
+            function printLogs() {
+                if (index < logs.length) {
+                    terminal.innerHTML += `<div class="text-slate-500">&gt; ${logs[index]}</div>`;
+                    index++;
+                    setTimeout(printLogs, 100);
+                } else {
+                    if (isCorrect) {
+                        terminal.innerHTML += `
+                            <div class="text-emerald-500 font-bold mt-2">&gt; [SUCCESS] 本地語意樹編譯通過！無語法與邏輯漏洞。</div>
+                            <div class="text-slate-700 mt-1">&gt; 深度剖析: ${diagnosticDatabase[dbKey]}</div>
+                        `;
+                    } else {
+                        terminal.innerHTML += `
+                            <div class="text-rose-500 font-bold mt-2">&gt; [COMPILATION_WARNING] 偵測到結構不兼容。請重構語義。</div>
+                            <div class="text-rose-600 mt-1">&gt; 解除 Bug 提示: ${diagnosticDatabase[dbKey]}</div>
+                        `;
+                    }
+                }
+            }
+            printLogs();
+        }
+
+        // ==================== Gemini API 整合代碼（具備指數退避重試機制） ====================
+        const apiKey = ""; // 運行時由環境動態提供
+
+        async function fetchWithRetry(url, options, retries = 5, delay = 1000) {
+            try {
+                const response = await fetch(url, options);
+                if (!response.ok) throw new Error(`HTTP 錯誤！狀態碼: ${response.status}`);
+                return await response.json();
+            } catch (error) {
+                if (retries > 0) {
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                    return fetchWithRetry(url, options, retries - 1, delay * 2);
+                } else {
+                    throw error;
+                }
+            }
+        }
+
+        async function callGeminiAPI(prompt, systemInstruction) {
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+            const payload = {
+                contents: [{ parts: [{ text: prompt }] }],
+                systemInstruction: { parts: [{ text: systemInstruction }] }
+            };
+            return await fetchWithRetry(url, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(payload)
+            });
+        }
+
+        // Page 1: AI 課文輔導私教運行函數
+        async function askAITutor() {
+            const inputEl = document.getElementById("ai-tutor-input");
+            const responseEl = document.getElementById("ai-tutor-response");
+            const btnEl = document.getElementById("btn-ai-tutor");
+            const question = inputEl.value.trim();
+
+            if (!question) {
+                alert("請先輸入問題！");
+                return;
+            }
+
+            // UI 狀態重置
+            responseEl.classList.remove("hidden");
+            responseEl.className = "p-4 rounded-lg text-xs leading-relaxed border bg-amber-50 border-amber-200 text-amber-900";
+            responseEl.innerHTML = "⚡ 正在連線至 Gemini 模型，深度剖析您的課本內容，請稍候...";
+            btnEl.disabled = true;
+
+            const systemInstruction = `
+            你是一位專門教初中二年級文言文和現代說明文的語文名師。
+            你擅長以「理科生能聽懂的邏輯」和「結構化、因果鏈條完整」的白話文來解釋《習慣說》（劉蓉）、《桃花源記》（陶潛）、《秦陵兵馬俑》這三篇課文。
+            請根據學生的提問，將課文內涵解構成「輸入-過程-輸出」或因果映射。
+            請務必使用繁體中文（香港/台灣語境）來回答。
+            `;
+
+            try {
+                const result = await callGeminiAPI(question, systemInstruction);
+                const replyText = result.candidates?.[0]?.content?.parts?.[0]?.text;
+                
+                if (replyText) {
+                    responseEl.className = "p-4 rounded-lg text-xs leading-relaxed border bg-emerald-50 border-emerald-200 text-emerald-950 shadow-inner";
+                    // 格式化輸出換行
+                    responseEl.innerHTML = `<strong>🤖 AI 導師解答：</strong><br><br>${replyText.replace(/\n/g, "<br>")}`;
+                } else {
+                    throw new Error("無效的 API 響應數據。");
+                }
+            } catch (error) {
+                responseEl.className = "p-4 rounded-lg text-xs leading-relaxed border bg-rose-50 border-rose-200 text-rose-900";
+                responseEl.innerHTML = `❌ 連線失敗：無法獲取 AI 響應。請確認網絡環境，或稍後再試。錯誤細節：${error.message}`;
+            } finally {
+                btnEl.disabled = false;
+            }
+        }
+
+        // Page 4: AI 語意編譯分析器運行函數
+        async function parseSentenceWithAI() {
+            const inputEl = document.getElementById("ai-parser-input");
+            const responseEl = document.getElementById("ai-parser-response");
+            const btnEl = document.getElementById("btn-ai-parser");
+            const sentence = inputEl.value.trim();
+
+            if (!sentence) {
+                alert("請先輸入想要分析的句子！");
+                return;
+            }
+
+            // UI 狀態重置
+            responseEl.classList.remove("hidden");
+            responseEl.className = "p-4 rounded-lg text-xs leading-relaxed border bg-blue-50 border-blue-200 text-blue-900";
+            responseEl.innerHTML = "⚡ 正在加載語意語法編譯樹，分析句子結構中，請稍候...";
+            btnEl.disabled = true;
+
+            const systemInstruction = `
+            你是一個漢語語法編譯器與語意剖析大師。
+            你的任務是接收用戶輸入的任意漢語單句，並將其拆解為句子成分：[主語]、(定語)、[狀語]、謂語、<補語>、雙下劃線賓語。
+            請按照以下理科生最習慣的精確格式輸出結果：
+            1. **標記句**：輸出使用了正確括號標記的句子。例如：[昨天]，(初二級的) 同學 [都] 聽 <懂> 了 (這堂) 精彩的 語文課。（主語、謂語、賓語加粗，賓語加雙底線）。
+            2. **成分對應表**：
+               - 主語：
+               - 謂語：
+               - 賓語：
+               - 定語：
+               - 狀語：
+               - 補語：
+            3. **語法 Debug 診斷**：深入剖析為什麼該句子這樣切分，特別說明定語修飾名詞、狀語修飾動詞/形容詞、補語位於動詞後做補充的關係，幫助理科思維的學生徹底理解語義結構鏈條。
+            請務必使用繁體中文回答，不含任何亂碼，格式排版清爽優雅。
+            `;
+
+            try {
+                const result = await callGeminiAPI(sentence, systemInstruction);
+                const replyText = result.candidates?.[0]?.content?.parts?.[0]?.text;
+                
+                if (replyText) {
+                    responseEl.className = "p-4 rounded-lg text-xs leading-relaxed border bg-slate-900 border-slate-700 text-slate-100 font-mono shadow-inner";
+                    responseEl.innerHTML = `<strong>🤖 漢語語意編譯器分析結果：</strong><br><br>${replyText.replace(/\n/g, "<br>")}`;
+                } else {
+                    throw new Error("無效的 API 響應數據。");
+                }
+            } catch (error) {
+                responseEl.className = "p-4 rounded-lg text-xs leading-relaxed border bg-rose-50 border-rose-200 text-rose-900";
+                responseEl.innerHTML = `❌ 編譯失敗：無法獲取語法分析數據。請重試。錯誤細節：${error.message}`;
+            } finally {
+                btnEl.disabled = false;
+            }
+        }
+    </script>
+</body>
+</html>
